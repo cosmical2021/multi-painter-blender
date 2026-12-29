@@ -1,0 +1,26 @@
+schema_version = "1.0.0"
+
+id = "multi_paint"
+version = "1.2.1"
+name = "Multi-Paint"
+tagline = "Paint, clone, heal and inpaint many texture layers at once"
+maintainer = "Multi-Paint authors"
+type = "add-on"
+
+tags = ["Paint"]
+
+blender_version_min = "5.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+[permissions]
+files = "Save painted texture layers to disk"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "/.git/",
+  "/*.zip",
+]

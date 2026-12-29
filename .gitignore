@@ -1,0 +1,8 @@
+# Rust / Python build outputs
+multi_paint_gpu/target/
+dist/
+__pycache__/
+*.pyc
+
+# Compiled GPU engine (rebuild with build_gpu_addon.ps1)
+multi_paint_gpu/tests/multi_paint_gpu.pyd
